@@ -5,7 +5,7 @@ fall to the corruption and must be won back in combat: slay the champion holding
 across its streets.
 
 Use this API to check whether a town has fallen, whether a mob is one of its guardians, and to react when towns fall,
-reclaims start, and towns are won back. Contested Ruins itself is *[sold on BuiltByBit: link]*; this API is MIT licensed.
+reclaims start, and towns are won back. Contested Ruins itself is *[sold on BuiltByBit: [link](https://builtbybit.com/resources/contested-ruins-towny-town-reclaims.134296/)]*; this API is MIT licensed.
 
 ## Add it to your project
 
